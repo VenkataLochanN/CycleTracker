@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/latte_blue</item>
+        <item name="colorOnPrimary">@color/latte_base</item>
+        <item name="colorPrimaryContainer">@color/latte_lavender</item>
+        <item name="colorOnPrimaryContainer">@color/latte_crust</item>
+        <item name="colorSecondary">@color/latte_pink</item>
+        <item name="colorOnSecondary">@color/latte_crust</item>
+        <item name="colorSecondaryContainer">@color/latte_flamingo</item>
+        <item name="colorOnSecondaryContainer">@color/latte_crust</item>
+        <item name="colorTertiary">@color/latte_green</item>
+        <item name="colorOnTertiary">@color/latte_crust</item>
+        <item name="colorTertiaryContainer">@color/latte_teal</item>
+        <item name="colorOnTertiaryContainer">@color/latte_crust</item>
+        <item name="colorError">@color/latte_red</item>
+        <item name="colorOnError">@color/latte_crust</item>
+
+        <item name="android:colorBackground">@color/latte_base</item>
+        <item name="colorOnBackground">@color/latte_text</item>
+        <item name="colorSurface">@color/latte_surface0</item>
+        <item name="colorOnSurface">@color/latte_text</item>
+        <item name="colorSurfaceVariant">@color/latte_subtext0</item>
+        <item name="colorOnSurfaceVariant">@color/latte_text</item>
+
+        <item name="colorOutline">@color/latte_subtext0</item>
+        <item name="android:textColorPrimary">@color/latte_text</item>
+        <item name="android:textColorSecondary">@color/latte_subtext1</item>
+    </style>
+</resources>

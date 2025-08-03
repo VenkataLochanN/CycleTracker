@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_load_data"
+        android:title="Load Saved Data (Internal)" />
+    <item
+        android:id="@+id/action_export_data"
+        android:title="Export Data to File" />
+    <item
+        android:id="@+id/action_import_data_file"
+        android:title="Import Data from File" />
+</menu>
